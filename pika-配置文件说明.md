@@ -110,6 +110,7 @@
     # 指定后台压缩线程数量，默认为1，范围为[1, 4]
     max-background-compactions : 1
 
+    # 等同于 rocksdb Options::max_open_files，指定最多可以打开的 sst 文件句柄数目
     # max-cache-files default is 5000
     max-cache-files : 5000
 
